@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#101827"><meta name="description" content="رهرو؛ سامانه مطالعه و آمادگی آزمون دکتری مدیریت بازرگانی">
+<title>رهرو | مسیر مطالعه دکتری مدیریت بازرگانی</title>
+<style>
+:root{--bg:#0b1220;--panel:#121d2e;--panel2:#172438;--line:#26364d;--txt:#edf3fb;--muted:#9aabc1;--accent:#69d3b0;--blue:#8eb8ff;--gold:#f2c879;--red:#ff8f8f;--radius:18px}*{box-sizing:border-box}body{margin:0;background:radial-gradient(circle at 85% -10%,#1d3550 0,transparent 35%),var(--bg);color:var(--txt);font-family:Tahoma,"Vazirmatn",system-ui,sans-serif;line-height:1.8}button,input,textarea,select{font:inherit}button{cursor:pointer}.shell{max-width:1180px;margin:auto;padding:20px}.top{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap;margin-bottom:20px}.brand{display:flex;align-items:center;gap:12px}.logo{width:48px;height:48px;border-radius:15px;background:linear-gradient(135deg,#69d3b0,#4e8cc8);display:grid;place-items:center;color:#071521;font-size:25px;font-weight:bold}.brand h1{font-size:23px;margin:0}.brand p{margin:0;color:var(--muted);font-size:12px}.actions{display:flex;gap:8px;flex-wrap:wrap}.btn{border:1px solid var(--line);background:var(--panel2);color:var(--txt);padding:8px 13px;border-radius:11px}.btn.primary{background:var(--accent);color:#082019;border-color:var(--accent);font-weight:bold}.btn:disabled{opacity:.5;cursor:not-allowed}.tabs{display:flex;gap:7px;overflow:auto;padding:5px 0 14px}.tab{white-space:nowrap;border:1px solid var(--line);background:transparent;color:var(--muted);padding:9px 15px;border-radius:12px}.tab.active{background:#20354b;color:var(--txt);border-color:#45617e}.view{display:none}.view.active{display:block}.grid{display:grid;grid-template-columns:repeat(12,1fr);gap:14px}.card{background:linear-gradient(160deg,var(--panel),#101a29);border:1px solid var(--line);border-radius:var(--radius);padding:17px;min-width:0}.span8{grid-column:span 8}.span6{grid-column:span 6}.span4{grid-column:span 4}.span12{grid-column:span 12}.eyebrow{color:var(--accent);font-size:12px;font-weight:bold}.big{font-size:29px;font-weight:bold;line-height:1.3}.muted{color:var(--muted)}.statrow{display:flex;gap:10px;flex-wrap:wrap}.stat{flex:1;min-width:115px;background:var(--panel2);padding:13px;border-radius:13px}.stat strong{display:block;font-size:23px}.progress{height:9px;background:#25364a;border-radius:20px;overflow:hidden}.progress i{display:block;height:100%;background:linear-gradient(90deg,var(--accent),var(--blue));width:0}.sectionhead{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;margin-bottom:12px}.sectionhead h2,.card h2{font-size:18px;margin:0}.daylist{display:grid;gap:9px}.day{display:grid;grid-template-columns:58px 1fr auto;gap:12px;align-items:center;padding:12px;background:var(--panel2);border:1px solid transparent;border-radius:13px}.day.done{border-color:#397e6b;background:#142b2b}.daynum{font-weight:bold;color:var(--accent);text-align:center}.day h3{margin:0;font-size:14px}.day p{margin:2px 0 0;color:var(--muted);font-size:12px}.tag{font-size:11px;border:1px solid var(--line);border-radius:20px;padding:2px 8px;color:var(--muted)}.check{accent-color:var(--accent);width:20px;height:20px}.field{width:100%;border:1px solid var(--line);background:#0d1725;color:var(--txt);border-radius:11px;padding:10px;outline:none}.field:focus{border-color:var(--accent)}textarea.field{min-height:110px;resize:vertical}.filters{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:13px}.filters .field{max-width:260px}.timer{font-size:52px;font-weight:bold;text-align:center;direction:ltr;font-variant-numeric:tabular-nums;margin:12px 0}.timerbuttons{display:flex;justify-content:center;gap:8px;flex-wrap:wrap}.calendar{display:grid;grid-template-columns:repeat(7,1fr);gap:6px}.calcell{min-height:55px;background:var(--panel2);border-radius:9px;padding:6px;text-align:center;font-size:12px}.calcell.head{min-height:auto;background:transparent;color:var(--muted)}.calcell.today{outline:2px solid var(--accent)}.calcell.studied{background:#1b493d}.topic{padding:14px;border:1px solid var(--line);border-radius:13px;margin:8px 0;background:var(--panel2)}.topic h3{margin:0 0 4px;font-size:15px}.topic p{margin:0;color:var(--muted);font-size:13px}.pill{display:inline-block;background:#20354b;color:#bcd8ff;border-radius:20px;padding:2px 9px;font-size:11px}.empty{padding:30px;text-align:center;color:var(--muted)}.footer{text-align:center;color:var(--muted);font-size:11px;padding:25px 0}.hide{display:none!important}@media(max-width:760px){.shell{padding:13px}.span8,.span6,.span4{grid-column:span 12}.day{grid-template-columns:43px 1fr auto}.day p{max-width:230px}.brand h1{font-size:20px}.big{font-size:25px}}
+</style></head>
+<body><div class="shell">
+<header class="top"><div class="brand"><div class="logo">ر</div><div><h1>رهرو</h1><p>سامانه مطالعه و آمادگی دکتری مدیریت بازرگانی</p></div></div><div class="actions"><button class="btn" id="exportBtn">خروجی پشتیبان</button><button class="btn" id="importBtn">بازیابی اطلاعات</button><input id="importFile" type="file" accept="application/json" class="hide"></div></header>
+<nav class="tabs" aria-label="بخش‌ها"><button class="tab active" data-view="home">داشبورد</button><button class="tab" data-view="roadmap">نقشه راه ۱۰۰ روزه</button><button class="tab" data-view="library">بانک مباحث</button><button class="tab" data-view="review">مرور و یادداشت</button><button class="tab" data-view="tools">ابزار مطالعه</button></nav>
+<main>
+<section class="view active" id="home"><div class="grid">
+<div class="card span8"><div class="eyebrow">مسیر پیش رو</div><h2 style="font-size:22px;margin:5px 0">هر روز، یک قدم واقعی</h2><p class="muted">برنامه ۱۰۰ روزه، نقطه شروع یک مسیر بلندمدت برای تسلط بر مدیریت بازرگانی و بازاریابی است.</p><div class="statrow"><div class="stat"><span class="muted">روزهای تکمیل‌شده</span><strong id="doneCount">۰</strong></div><div class="stat"><span class="muted">درصد پیشرفت</span><strong id="percent">۰٪</strong></div><div class="stat"><span class="muted">زمان مطالعه ثبت‌شده</span><strong id="studyTotal">۰ دقیقه</strong></div></div><div style="margin-top:15px" class="progress"><i id="mainProgress"></i></div></div>
+<div class="card span4"><div class="eyebrow">امروز در رهرو</div><div class="big" id="todayDay">روز ۱</div><h2 id="todayTitle">مبانی مدیریت</h2><p class="muted" id="todayDesc">شروع مسیر و شناخت نقشه راه</p><button class="btn primary" style="width:100%;margin-top:10px" id="goToday">رفتن به برنامه امروز</button></div>
+<div class="card span6"><div class="sectionhead"><h2>ادامه مسیر</h2><span class="tag">نزدیک‌ترین کار ناتمام</span></div><div id="nextTask"></div></div>
+<div class="card span6"><div class="sectionhead"><h2>ترکیب مسیر مطالعاتی</h2><span class="tag">۱۰۰ روز</span></div><div id="phaseStats"></div></div>
+<div class="card span12"><div class="sectionhead"><h2>یادآوری مهم</h2><span class="pill">اصل رهرو</span></div><p class="muted">تیک‌زدن به‌تنهایی نشانه یادگیری نیست. بعد از هر مبحث، تلاش کن بدون نگاه‌کردن به جزوه، ایده اصلی را توضیح بدهی و چند سؤال از خودت بپرسی. وضعیت «تسلط» را فقط زمانی ثبت کن که بتوانی مفهوم را بازیابی و در مثال تازه به کار ببری.</p></div>
+</div></section>
+<section class="view" id="roadmap"><div class="card"><div class="sectionhead"><div><div class="eyebrow">برنامه اجرایی</div><h2>نقشه راه ۱۰۰ روزه</h2></div><span class="tag" id="roadmapCount">۰ از ۱۰۰</span></div><div class="filters"><input class="field" id="daySearch" placeholder="جست‌وجو در عنوان یا موضوع…"><select class="field" id="phaseFilter"><option value="">همه مراحل</option></select><select class="field" id="statusFilter"><option value="">همه وضعیت‌ها</option><option value="done">انجام‌شده</option><option value="todo">باقی‌مانده</option></select></div><div class="daylist" id="dayList"></div></div></section>
+<section class="view" id="library"><div class="card"><div class="sectionhead"><div><div class="eyebrow">مرجع موضوعی</div><h2>بانک مباحث دکتری مدیریت بازرگانی</h2></div><span class="tag">قابل توسعه</span></div><p class="muted">هر مبحث شناسه مستقل دارد. در نسخه‌های بعد می‌توان درسنامه، ویدئو، پادکست، منبع و آزمون را به همین شناسه متصل کرد.</p><div class="filters"><input class="field" id="topicSearch" placeholder="جست‌وجوی مبحث…"><select class="field" id="subjectFilter"><option value="">همه درس‌ها</option></select></div><div id="topicList"></div></div></section>
+<section class="view" id="review"><div class="grid"><div class="card span6"><div class="eyebrow">یادداشت روزانه</div><h2>دفتر مطالعه</h2><label class="muted" for="noteDay">روز برنامه</label><select class="field" id="noteDay"></select><label class="muted" for="noteText">یادداشت، نکته یا سؤال</label><textarea class="field" id="noteText" placeholder="چه چیزی یاد گرفتی؟ چه چیزی مبهم ماند؟"></textarea><button class="btn primary" id="saveNote" style="margin-top:10px">ذخیره یادداشت</button><span class="muted" id="noteStatus"></span></div><div class="card span6"><div class="eyebrow">چرخه یادگیری</div><h2>وضعیت تسلط مباحث</h2><p class="muted">برای هر مبحث وضعیت مطالعه و مرور را مستقل ثبت کن.</p><div id="reviewSummary"></div></div></div></section>
+<section class="view" id="tools"><div class="grid"><div class="card span6"><div class="eyebrow">تمرکز عمیق</div><h2>پومودورو</h2><p class="muted">۲۵ دقیقه تمرکز و ۵ دقیقه استراحت</p><div class="timer" id="pomoDisplay">25:00</div><div class="timerbuttons"><button class="btn primary" id="pomoStart">شروع</button><button class="btn" id="pomoPause">توقف</button><button class="btn" id="pomoReset">از نو</button><button class="btn" id="pomoSwitch">مرحله بعد</button></div><p class="muted" style="text-align:center" id="pomoMode">زمان تمرکز</p></div>
+<div class="card span6"><div class="eyebrow">ثبت زمان</div><h2>زمان‌سنج مطالعه</h2><div class="timer" id="stopDisplay">00:00:00</div><div class="timerbuttons"><button class="btn primary" id="stopStart">شروع</button><button class="btn" id="stopPause">توقف و ثبت</button><button class="btn" id="stopReset">صفرکردن</button></div><p class="muted" id="stopStatus" style="text-align:center">زمان مطالعه را با شروع و توقف ثبت کن.</p></div>
+<div class="card span12"><div class="sectionhead"><h2>تقویم مطالعه</h2><div class="actions"><button class="btn" id="prevMonth">ماه قبل</button><strong id="monthLabel"></strong><button class="btn" id="nextMonth">ماه بعد</button></div></div><div class="calendar" id="calendar"></div><p class="muted">روزهای سبز، روزهایی هستند که حداقل یک فعالیت مطالعاتی ثبت کرده‌ای.</p></div></div></section>
+</main><footer class="footer">رهرو · نسخه نخست سامانه مطالعه دکتری مدیریت بازرگانی · اطلاعات این نسخه در همین مرورگر ذخیره می‌شود.</footer></div>
+<script>
+const phases=[
+["آغاز و مبانی مدیریت",1,10],["مبانی سازمان و مدیریت",11,20],["رفتار سازمانی فردی",21,30],["رفتار سازمانی گروهی و منابع انسانی",31,40],["بازاریابی پایه و STP",41,55],["آمیخته بازاریابی و برند",56,70],["رفتار مصرف‌کننده و بازاریابی پیشرفته",71,82],["مدیریت استراتژیک",83,91],["روش تحقیق مفهومی و جمع‌بندی",92,100]
+];
+const raw=[
+["آشنایی با آزمون و طراحی مسیر","هدف‌گذاری، ساختار برنامه، شیوه مطالعه فعال"],
+["مفهوم مدیریت و سازمان","تعریف مدیریت، اثربخشی، کارایی و بهره‌وری"],
+["وظایف مدیریت","برنامه‌ریزی، سازماندهی، رهبری و کنترل"],
+["سطوح و مهارت‌های مدیران","مهارت فنی، انسانی، ادراکی و نقش‌های مدیریتی"],
+["سیر تحول نظریه‌های مدیریت","مدیریت علمی، اصول اداری و بوروکراسی"],
+["مکتب روابط انسانی","مطالعات هاثورن و توجه به عوامل اجتماعی"],
+["رویکرد سیستمی و اقتضایی","ورودی، فرایند، خروجی و تناسب با شرایط"],
+["تصمیم‌گیری مدیریتی","مدل عقلایی، محدودیت عقلانیت و شهود"],
+["برنامه‌ریزی و هدف‌گذاری","رسالت، چشم‌انداز، هدف و برنامه عملیاتی"],
+["مرور مبانی مدیریت","بازیابی مفاهیم و پاسخ به پرسش‌های ترکیبی"],
+["ساختار سازمانی","تقسیم کار، رسمیت، تمرکز و پیچیدگی"],
+["انواع ساختار سازمانی","وظیفه‌ای، بخشی، ماتریسی و شبکه‌ای"],
+["فرهنگ سازمانی","لایه‌ها، کارکردها و شکل‌گیری فرهنگ"],
+["محیط سازمان","محیط عمومی، اختصاصی و عدم‌اطمینان"],
+["قدرت و اختیار","منابع قدرت، اختیار رسمی و مسئولیت"],
+["تمرکز و عدم تمرکز","مزایا، محدودیت‌ها و عوامل انتخاب"],
+["هماهنگی و طراحی شغل","سازوکارهای هماهنگی و غنی‌سازی شغل"],
+["تغییر سازمانی","نیروهای تغییر، مقاومت و مدیریت تحول"],
+["یادگیری و سازمان یادگیرنده","دانش سازمانی و یادگیری مستمر"],
+["مرور مبانی سازمان","تحلیل سناریوهای ساختار و محیط"],
+["شخصیت و تفاوت‌های فردی","ویژگی‌های شخصیتی و پنج عامل بزرگ"],
+["ادراک و اسناد","خطاهای ادراکی و نسبت‌دادن علت رفتار"],
+["نگرش و رضایت شغلی","اجزای نگرش، تعهد و رضایت"],
+["ارزش‌ها و هیجان‌ها","هوش هیجانی و اثر هیجان بر کار"],
+["انگیزش؛ نظریه‌های محتوایی","مازلو، هرزبرگ، مک‌کللند و الدرفر"],
+["انگیزش؛ نظریه‌های فرایندی","انتظار، برابری و هدف‌گذاری"],
+["تقویت و طراحی شغل","تقویت رفتار، بازخورد و ویژگی‌های شغل"],
+["یادگیری فردی","شرطی‌سازی، یادگیری اجتماعی و شناختی"],
+["استرس و مدیریت آن","منابع استرس، پیامدها و مقابله"],
+["مرور رفتار فردی","تحلیل موقعیت‌های انگیزشی و ادراکی"],
+["گروه و تیم","مراحل شکل‌گیری گروه و اثربخشی تیم"],
+["ارتباطات سازمانی","فرایند ارتباط، موانع و بازخورد"],
+["رهبری؛ رویکردهای کلاسیک","ویژگی‌ها، رفتارها و اقتضایی"],
+["رهبری نوین","تحول‌آفرین، تبادلی، خدمتگزار و اصیل"],
+["قدرت، سیاست و تعارض","منابع تعارض و راهبردهای مدیریت"],
+["مذاکره","مذاکره توزیعی، تلفیقی و آماده‌سازی"],
+["تصمیم‌گیری گروهی","طوفان فکری، گروه اسمی و تفکر گروهی"],
+["مدیریت منابع انسانی","جایگاه راهبردی و چرخه منابع انسانی"],
+["تحلیل شغل و برنامه‌ریزی نیروی انسانی","شرح شغل، شرایط احراز و پیش‌بینی نیاز"],
+["جذب، انتخاب و ارزیابی عملکرد","روش‌های انتخاب و خطاهای ارزیابی"],
+["مرور رفتار گروهی و منابع انسانی","حل سؤال و جمع‌بندی مفهومی"],
+["مفهوم و فلسفه بازاریابی","نیاز، خواسته، تقاضا و ارزش مشتری"],
+["مفاهیم بازار و محیط بازاریابی","محیط خرد و کلان و تحلیل رقبا"],
+["تحلیل وضعیت و مزیت رقابتی","SWOT، زنجیره ارزش و قابلیت‌ها"],
+["تحقیقات بازاریابی","تعریف مسئله، طرح تحقیق و داده‌ها"],
+["رفتار مصرف‌کننده؛ مبانی","فرایند تصمیم خرید و عوامل اثرگذار"],
+["بخش‌بندی بازار","معیارهای جغرافیایی، جمعیت‌شناختی، روان‌شناختی و رفتاری"],
+["هدف‌گیری بازار","ارزیابی جذابیت بخش‌ها و راهبردهای پوشش"],
+["جایگاه‌یابی","ارزش پیشنهادی، نقشه ادراکی و تمایز"],
+["STP یکپارچه","اتصال بخش‌بندی، هدف‌گیری و جایگاه‌یابی"],
+["ارزش، رضایت و وفاداری مشتری","ارزش ادراک‌شده و رابطه بلندمدت"],
+["مدیریت ارتباط با مشتری","چرخه CRM و داده‌های مشتری"],
+["رقابت و استراتژی‌های رشد","ماتریس آنسوف و مسیرهای رشد"],
+["سبد کسب‌وکار","ماتریس BCG و منطق تخصیص منابع"],
+["تحلیل پرتفوی و GE","جذابیت صنعت و قدرت کسب‌وکار"],
+["مرور بازاریابی پایه و STP","تمرین سناریو و پرسش‌های ترکیبی"],
+["آمیخته بازاریابی و محصول","4P و نقش محصول در ارزش‌آفرینی"],
+["سطوح و طبقه‌بندی محصول","منافع اصلی، محصول واقعی و افزوده"],
+["چرخه عمر محصول","معرفی، رشد، بلوغ و افول"],
+["نوآوری و توسعه محصول جدید","مراحل توسعه و پذیرش نوآوری"],
+["برند و ارزش ویژه برند","هویت، تصویر، آگاهی و تداعی برند"],
+["معماری و جایگاه برند","گسترش برند، زیر品牌 و سبد برند"],
+["قیمت‌گذاری؛ مبانی","اهداف، تقاضا، هزینه و رقابت"],
+["روش‌ها و راهبردهای قیمت‌گذاری","ارزش‌محور، نفوذی، پرمیوم و پویا"],
+["کانال‌های توزیع","طراحی کانال، واسطه‌ها و تعارض کانال"],
+["خرده‌فروشی و عمده‌فروشی","قالب‌های خرده‌فروشی و تجربه خرید"],
+["ارتباطات بازاریابی یکپارچه","تبلیغات، روابط عمومی، فروش و ترفیع"],
+["بازاریابی دیجیتال","قیف، محتوا، عملکرد و شاخص‌های دیجیتال"],
+["بازاریابی خدمات","ویژگی‌های خدمات و آمیخته 7P"],
+["کیفیت خدمات و تجربه مشتری","مدل شکاف و مدیریت تجربه"],
+["مرور آمیخته بازاریابی","حل مسئله محصول، قیمت، توزیع و ترفیع"],
+["فرایند تصمیم‌گیری مصرف‌کننده","تشخیص نیاز تا رفتار پس از خرید"],
+["عوامل فرهنگی و اجتماعی خرید","فرهنگ، خرده‌فرهنگ، طبقه و گروه مرجع"],
+["عوامل فردی و روان‌شناختی","انگیزش، ادراک، یادگیری و سبک زندگی"],
+["بازاریابی رابطه‌مند","اعتماد، تعهد و حفظ مشتری"],
+["بازاریابی B2B","تقاضای مشتق‌شده و فرایند خرید سازمانی"],
+["بازاریابی بین‌الملل","استانداردسازی، انطباق و ورود به بازار"],
+["بازاریابی مسئولانه و اخلاقی","پایداری، اخلاق و مسئولیت اجتماعی"],
+["بازاریابی چریکی و گاو بنفش","تمایز، گفت‌وگوپذیری و جلب توجه"],
+["بازاریابی نوآورانه و پلتفرمی","اثر شبکه‌ای و مدل‌های پلتفرمی"],
+["مرور رفتار مصرف‌کننده","تحلیل سفر مشتری و سناریوها"],
+["مبانی مدیریت استراتژیک","استراتژی، سطوح و فرایند مدیریت راهبردی"],
+["تحلیل محیط بیرونی","PESTEL و پنج نیروی پورتر"],
+["تحلیل درونی سازمان","منابع، قابلیت‌ها و VRIO"],
+["خلق مزیت رقابتی","تمایز، رهبری هزینه و تمرکز"],
+["استراتژی‌های سطح شرکت","تنوع، یکپارچگی و ائتلاف"],
+["استراتژی کسب‌وکار و رقابت","موضع‌یابی رقابتی و پاسخ به رقبا"],
+["اجرا و کنترل استراتژی","ساختار، فرهنگ، شاخص و کارت امتیازی متوازن"],
+["مدیریت تغییر و تحول راهبردی","موانع اجرا و هم‌راستاسازی"],
+["مرور مدیریت استراتژیک","تحلیل مورد و انتخاب راهبرد"],
+["مبانی روش تحقیق","مسئله، سؤال، فرضیه و مدل مفهومی"],
+["متغیرها و سنجش","تعریف مفهومی، عملیاتی و مقیاس‌ها"],
+["طرح‌های پژوهش و نمونه‌گیری","کمی، کیفی، آمیخته و منطق نمونه‌گیری"],
+["روایی، پایایی و اخلاق پژوهش","کیفیت ابزار و اصول اخلاقی"],
+["مرور جامع و آزمون شبیه‌سازی اول","تحلیل خطاها و دفترچه اشتباهات"],
+["مرور جامع بازاریابی","بازیابی STP، 4P، برند و رفتار مصرف‌کننده"],
+["مرور جامع مدیریت و سازمان","بازیابی مبانی، ساختار و منابع انسانی"],
+["آزمون شبیه‌سازی دوم","مدیریت زمان و تحلیل پاسخ‌ها"],
+["رفع اشکال هدفمند","تمرکز بر سه ضعف پرتکرار"],
+["آزمون شبیه‌سازی سوم و جمع‌بندی","ارزیابی نهایی و برنامه مرحله بعد"]
+];
+const subjects=[
+["مبانی مدیریت","مبانی مدیریت"],["مبانی مدیریت","وظایف مدیریت"],["مبانی مدیریت","مهارت‌های مدیریتی"],["مبانی مدیریت","سطوح مدیریت"],["مبانی مدیریت","نظریه‌های مدیریت"],["مبانی مدیریت","روابط انسانی"],["مبانی مدیریت","رویکردهای مدیریت"],["مبانی مدیریت","تصمیم‌گیری"],["مبانی مدیریت","برنامه‌ریزی"],["مبانی مدیریت","مرور"],
+["سازمان و مدیریت","ساختار سازمان"],["سازمان و مدیریت","ساختار سازمان"],["سازمان و مدیریت","فرهنگ سازمانی"],["سازمان و مدیریت","محیط سازمان"],["سازمان و مدیریت","قدرت و اختیار"],["سازمان و مدیریت","تمرکز"],["سازمان و مدیریت","طراحی سازمان"],["سازمان و مدیریت","تغییر سازمانی"],["سازمان و مدیریت","یادگیری سازمانی"],["سازمان و مدیریت","مرور"],
+...Array.from({length:20},(_,i)=>["رفتار سازمانی و منابع انسانی",["شخصیت","ادراک","نگرش","هیجان","انگیزش","انگیزش","طراحی شغل","یادگیری","استرس","مرور","گروه و تیم","ارتباطات","رهبری","رهبری نوین","تعارض","مذاکره","تصمیم‌گیری گروهی","مدیریت منابع انسانی","جذب و ارزیابی","مرور"][i]]),
+...Array.from({length:15},(_,i)=>["بازاریابی",["فلسفه بازاریابی","محیط بازاریابی","تحلیل وضعیت","تحقیقات بازاریابی","رفتار مصرف‌کننده","بخش‌بندی","هدف‌گیری","جایگاه‌یابی","STP","ارزش مشتری","CRM","رشد","BCG","GE","مرور STP"][i]]),
+...Array.from({length:15},(_,i)=>["بازاریابی",["4P","سطوح محصول","چرخه عمر","نوآوری محصول","برند","معماری برند","قیمت‌گذاری","راهبرد قیمت","توزیع","خرده‌فروشی","ارتباطات یکپارچه","دیجیتال","خدمات","کیفیت خدمات","مرور 4P"][i]]),
+...Array.from({length:12},(_,i)=>["بازاریابی پیشرفته",["تصمیم خرید","عوامل اجتماعی","عوامل روان‌شناختی","رابطه‌مند","B2B","بین‌الملل","اخلاق","گاو بنفش","پلتفرمی","مرور رفتار مصرف‌کننده","مرور پیشرفته","جمع‌بندی"][i]]),
+...Array.from({length:9},(_,i)=>["مدیریت استراتژیک",["مبانی استراتژی","PESTEL و پورتر","VRIO","مزیت رقابتی","استراتژی شرکتی","استراتژی رقابتی","اجرا و کنترل","تحول راهبردی","مرور استراتژیک"][i]]),
+...Array.from({length:9},(_,i)=>["روش تحقیق و جمع‌بندی",["مبانی تحقیق","متغیرها","طرح پژوهش","روایی و پایایی","آزمون اول","مرور بازاریابی","مرور مدیریت","آزمون دوم","آزمون سوم"][i]])
+];
+const days=raw.map((x,i)=>({id:i+1,title:x[0],desc:x[1],phase:phases.find(p=>i+1>=p[1]&&i+1<=p[2])[0],subject:subjects[i]?.[0]||"جمع‌بندی",topic:subjects[i]?.[1]||x[0],code:"R-"+String(i+1).padStart(3,"0")}));
+const topics=days.map(d=>({id:d.code,title:d.topic,subject:d.subject,description:d.title,day:d.id})).filter((v,i,a)=>a.findIndex(x=>x.title===v.title&&x.subject===v.subject)===i);
+const fa=n=>String(n).replace(/[0-9]/g,d=>"۰۱۲۳۴۵۶۷۸۹"[d]);
+const read=()=>{try{return JSON.parse(localStorage.getItem("rahro-v1")||"{}")}catch{return {}}};
+let state=Object.assign({done:{},notes:{},review:{},studySeconds:0,studyByDate:{},pomodoroCount:0},read());
+const save=()=>localStorage.setItem("rahro-v1",JSON.stringify(state));
+const el=id=>document.getElementById(id);
+function switchView(name){document.querySelectorAll(".view").forEach(v=>v.classList.toggle("active",v.id===name));document.querySelectorAll(".tab").forEach(b=>b.classList.toggle("active",b.dataset.view===name));if(name==="tools")drawCalendar()}
+document.querySelectorAll(".tab").forEach(b=>b.addEventListener("click",()=>switchView(b.dataset.view)));
+function renderHome(){let count=Object.values(state.done).filter(Boolean).length,pct=Math.round(count);el("doneCount").textContent=fa(count);el("percent").textContent=fa(pct)+"٪";el("mainProgress").style.width=pct+"%";el("studyTotal").textContent=fa(Math.floor(state.studySeconds/60))+" دقیقه";el("roadmapCount").textContent=fa(count)+" از ۱۰۰";
+let next=days.find(d=>!state.done[d.id])||days[99];el("todayDay").textContent="روز "+fa(next.id);el("todayTitle").textContent=next.title;el("todayDesc").textContent=next.desc;el("nextTask").innerHTML='<div class="topic"><span class="pill">'+next.phase+'</span><h3>'+next.title+'</h3><p>'+next.desc+'</p><button class="btn primary" style="margin-top:9px" onclick="switchView(\'roadmap\');document.getElementById(\'daySearch\').value=\''+next.title+'\';renderDays()">مشاهده مبحث</button></div>';
+el("phaseStats").innerHTML=phases.map(p=>{let done=days.filter(d=>d.id>=p[1]&&d.id<=p[2]&&state.done[d.id]).length,total=p[2]-p[1]+1;return '<div style="margin:10px 0"><div style="display:flex;justify-content:space-between;font-size:12px"><span>'+p[0]+'</span><span>'+fa(done)+'/'+fa(total)+'</span></div><div class="progress"><i style="width:'+(done/total*100)+'%"></i></div></div>'}).join("")}
+function renderDays(){let q=el("daySearch").value.trim().toLowerCase(),ph=el("phaseFilter").value,st=el("statusFilter").value;let list=days.filter(d=>(!q||(d.title+d.desc+d.phase).toLowerCase().includes(q))&&(!ph||d.phase===ph)&&(!st||(st==="done"?!!state.done[d.id]:!state.done[d.id])));el("dayList").innerHTML=list.map(d=>'<article class="day '+(state.done[d.id]?'done':'')+'"><div class="daynum">روز<br>'+fa(d.id)+'</div><div><h3>'+d.title+'</h3><p>'+d.desc+' · '+d.phase+'</p><span class="tag">'+d.code+'</span></div><input class="check" type="checkbox" aria-label="تکمیل روز '+d.id+'" '+(state.done[d.id]?'checked':'')+' onchange="toggleDay('+d.id+',this.checked)"></article>').join("")||'<div class="empty">موردی پیدا نشد.</div>'}
+window.toggleDay=(id,v)=>{state.done[id]=v;if(v){let key=new Date().toISOString().slice(0,10);state.studyByDate[key]=true}save();renderAll()};
+function renderLibrary(){let q=el("topicSearch").value.trim().toLowerCase(),sub=el("subjectFilter").value;let list=topics.filter(t=>(!q||(t.title+t.description+t.id).toLowerCase().includes(q))&&(!sub||t.subject===sub));el("topicList").innerHTML=list.map(t=>'<div class="topic"><div class="sectionhead"><h3>'+t.title+'</h3><span class="pill">'+t.id+'</span></div><p>'+t.subject+' · معرفی اولیه: '+t.description+' · روز برنامه '+fa(t.day)+'</p><div class="actions" style="margin-top:8px"><button class="btn" onclick="setNoteDay('+t.day+')">یادداشت این مبحث</button><button class="btn" onclick="toggleReview(\''+t.id+'\')">'+(state.review[t.id]?'مرور شد ✓':'ثبت مرور')+'</button></div></div>').join("")||'<div class="empty">مبحثی پیدا نشد.</div>'}
+window.toggleReview=id=>{state.review[id]=!state.review[id];save();renderLibrary();renderReview()};
+window.setNoteDay=id=>{switchView("review");el("noteDay").value=id;loadNote()};
+function renderReview(){el("reviewSummary").innerHTML='<div class="statrow"><div class="stat"><span class="muted">مباحث بانک</span><strong>'+fa(topics.length)+'</strong></div><div class="stat"><span class="muted">مرورهای ثبت‌شده</span><strong>'+fa(Object.values(state.review).filter(Boolean).length)+'</strong></div></div><div style="margin-top:12px" class="muted">مرور فعال '+fa(Object.entries(state.review).filter(x=>x[1]).length)+' مبحث ثبت شده است.</div>'}
+function loadNote(){let id=el("noteDay").value;el("noteText").value=state.notes[id]||"";el("noteStatus").textContent=""}
+el("noteDay").innerHTML=days.map(d=>'<option value="'+d.id+'">روز '+fa(d.id)+' · '+d.title+'</option>').join("");el("noteDay").addEventListener("change",loadNote);el("saveNote").onclick=()=>{state.notes[el("noteDay").value]=el("noteText").value;save();el("noteStatus").textContent="ذخیره شد."};
+function renderAll(){renderHome();renderDays();renderLibrary();renderReview()}
+phases.forEach(p=>el("phaseFilter").add(new Option(p[0],p[0])));[...new Set(topics.map(t=>t.subject))].forEach(s=>el("subjectFilter").add(new Option(s,s)));
+["daySearch","phaseFilter","statusFilter"].forEach(id=>el(id).addEventListener(id==="daySearch"?"input":"change",renderDays));["topicSearch","subjectFilter"].forEach(id=>el(id).addEventListener(id==="topicSearch"?"input":"change",renderLibrary));
+el("goToday").onclick=()=>{switchView("roadmap");let n=days.find(d=>!state.done[d.id])||days[99];el("daySearch").value=n.title;renderDays()};
+el("exportBtn").onclick=()=>{let blob=new Blob([JSON.stringify({app:"rahro",version:1,exportedAt:new Date().toISOString(),state},null,2)],{type:"application/json"}),a=document.createElement("a");a.href=URL.createObjectURL(blob);a.download="rahro-backup.json";a.click();URL.revokeObjectURL(a.href)};
+el("importBtn").onclick=()=>el("importFile").click();el("importFile").onchange=async e=>{try{let obj=JSON.parse(await e.target.files[0].text());if(!obj.state)throw Error();state=Object.assign(state,obj.state);save();renderAll();alert("اطلاعات بازیابی شد.")}catch{alert("فایل پشتیبان معتبر نیست.")}e.target.value=""};
+let pomoLeft=1500,pomoRunning=false,pomoBreak=false,pomoInterval=null;function fmt(s){return String(Math.floor(s/60)).padStart(2,"0")+":"+String(s%60).padStart(2,"0")}function drawPomo(){el("pomoDisplay").textContent=fmt(pomoLeft);el("pomoMode").textContent=pomoBreak?"زمان استراحت":"زمان تمرکز"}function switchPomo(){pomoBreak=!pomoBreak;pomoLeft=pomoBreak?300:1500;drawPomo()}el("pomoStart").onclick=()=>{if(pomoRunning)return;pomoRunning=true;pomoInterval=setInterval(()=>{pomoLeft--;drawPomo();if(pomoLeft<=0){clearInterval(pomoInterval);pomoRunning=false;if(!pomoBreak){state.pomodoroCount++;state.studySeconds+=1500;let k=new Date().toISOString().slice(0,10);state.studyByDate[k]=true;save();renderHome()}alert(pomoBreak?"استراحت تمام شد.":"یک نوبت تمرکز تمام شد.");switchPomo()}},1000)};el("pomoPause").onclick=()=>{clearInterval(pomoInterval);pomoRunning=false};el("pomoReset").onclick=()=>{clearInterval(pomoInterval);pomoRunning=false;pomoBreak=false;pomoLeft=1500;drawPomo()};el("pomoSwitch").onclick=()=>{clearInterval(pomoInterval);pomoRunning=false;switchPomo()};drawPomo();
+let swStart=0,swElapsed=0,swInt=null;function swDraw(){let s=Math.floor((swElapsed+(swStart?Date.now()-swStart:0))/1000);el("stopDisplay").textContent=[Math.floor(s/3600),Math.floor(s%3600/60),s%60].map(x=>String(x).padStart(2,"0")).join(":")}el("stopStart").onclick=()=>{if(swStart)return;swStart=Date.now();swInt=setInterval(swDraw,250)};el("stopPause").onclick=()=>{if(!swStart)return;swElapsed+=Date.now()-swStart;swStart=0;clearInterval(swInt);let sec=Math.floor(swElapsed/1000);state.studySeconds+=sec;let k=new Date().toISOString().slice(0,10);state.studyByDate[k]=true;save();renderHome();el("stopStatus").textContent="زمان ثبت شد: "+fa(Math.floor(sec/60))+" دقیقه";swElapsed=0;swDraw()};el("stopReset").onclick=()=>{swStart=0;swElapsed=0;clearInterval(swInt);swDraw()};swDraw();
+let calDate=new Date();function drawCalendar(){let y=calDate.getFullYear(),m=calDate.getMonth(),first=new Date(y,m,1).getDay(),count=new Date(y,m+1,0).getDate(),names=["ی","د","س","چ","پ","ج","ش"];el("monthLabel").textContent=new Intl.DateTimeFormat("fa-IR",{month:"long",year:"numeric"}).format(calDate);let out=names.map(n=>'<div class="calcell head">'+n+'</div>').join("");for(let i=0;i<first;i++)out+='<div class="calcell"></div>';for(let d=1;d<=count;d++){let date=new Date(y,m,d),key=date.toISOString().slice(0,10),today=new Date().toDateString()===date.toDateString();out+='<div class="calcell '+(today?'today ':'')+(state.studyByDate[key]?'studied':'')+'">'+fa(d)+'</div>'}el("calendar").innerHTML=out}el("prevMonth").onclick=()=>{calDate.setMonth(calDate.getMonth()-1);drawCalendar()};el("nextMonth").onclick=()=>{calDate.setMonth(calDate.getMonth()+1);drawCalendar()};
+renderAll();loadNote();drawCalendar();
+</script></body></html>
