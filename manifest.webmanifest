@@ -1,0 +1,13 @@
+{
+  "name": "رهرو | مطالعه دکتری مدیریت بازرگانی",
+  "short_name": "رهرو",
+  "lang": "fa",
+  "dir": "rtl",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0b1220",
+  "theme_color": "#101827",
+  "description": "سامانه مطالعه و آمادگی آزمون دکتری مدیریت بازرگانی",
+  "icons": []
+}
